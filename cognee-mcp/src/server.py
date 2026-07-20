@@ -1969,6 +1969,8 @@ async def main():
         from cognee.modules.engine.operations.setup import setup
         from cognee.run_migrations import run_migrations
 
+import utils.transport
+import utils.session
         logger.info("Running database migrations...")
 
         # Database setup and migrations print progress and "table already
